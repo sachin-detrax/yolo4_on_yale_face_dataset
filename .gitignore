@@ -1,0 +1,83 @@
+# Model weights (too large for GitHub)
+output/model_weights/
+*.pth
+*.weights
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (often large)
+*.csv
+*.json
+!tests/fixtures/**/*.json
+
+# Logs
+*.log
+
+# Output and checkpoints
+output/checkpoints/
+output/test_results/
+output/*.png
+output/*.jpg
+!output/validation_visualizations/
+
+# Cloned repositories (keep only scripts, not entire repos)
+pytorch-YOLOv4/
+
+# PyTorch artifacts
+*.pt
+*.ckpt
+
+# Test coverage and reports
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Data processing artifacts
+*.h5
+*.pkl
+*.pickle
+
+# Model exports
+onnx/
+saved_model/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Distribution and packaging
+build/
+dist/
+*.egg-info/

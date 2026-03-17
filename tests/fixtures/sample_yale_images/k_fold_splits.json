@@ -1,0 +1,62 @@
+{
+  "fold_1": {
+    "train": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "val": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "train_images": [
+      "sample_01.png",
+      "sample_02.png",
+      "sample_03.png",
+      "sample_04.png"
+    ],
+    "val_images": [
+      "sample_05.png",
+      "sample_06.png",
+      "sample_07.png",
+      "sample_08.png",
+      "sample_09.png",
+      "sample_10.png"
+    ]
+  },
+  "fold_2": {
+    "train": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "val": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "train_images": [
+      "sample_05.png",
+      "sample_06.png",
+      "sample_07.png",
+      "sample_08.png",
+      "sample_09.png",
+      "sample_10.png"
+    ],
+    "val_images": [
+      "sample_01.png",
+      "sample_02.png",
+      "sample_03.png",
+      "sample_04.png"
+    ]
+  }
+}
